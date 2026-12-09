@@ -23,7 +23,7 @@ This is a series of integer/fixed-point arithmetic library. All IP cores in this
 
 | Math Function | Repository |
 | -- | -- |
-| Division (a / b, a % b) | [HSFA-NON-RESTORING-DIV](https://github.com/hasu-ic-club/hsa1-non-restoring-div) |
+| Division (a / b, a % b) | [HSA1-NON-RESTORING-DIV](https://github.com/hasu-ic-club/hsa1-non-restoring-div) |
 
 ### HSXx FPGA-based High-Speed Communication
 HSX series IPs are optimized for FPGAs to implement high-performance high-speed communication buses on them.
@@ -35,19 +35,11 @@ We use [FuseSoC](https://github.com/olofk/fusesoc) to manage **dependencies and 
 FuseSoC allows easy reuse, configuration, and simulation of IP blocks across projects.
 You can also use FuseSoC to integrate our components directly into your design, ensuring a consistent and automated build flow.
 
-## Coding Style and License
-All components in this library follow a clean and unified coding style, with high readability and synthesizability in mind.
-Under the MIT License, you are free to:
-- Modify the functions or designs as you wish.
-- Integrate them into commercial or academic projects.
-- Contribute improvements or bug fixes back to the community.
+## Coding Style and Licensing
 
-## Contributing
-We warmly welcome community contributions!
-If you’d like to improve a design, add a new feature, or share your own module:
-- Fork the repository you want to edit.
-- Make your changes and test them.
-- Submit a pull request with a clear description.
+All components in this library follow a clean and consistent coding style, with an emphasis on readability, maintainability, and synthesizability.
 
-We review all contributions carefully to maintain design quality and consistency.
+The library adopts the **Apache License 2.0 (Apache-2.0)** together with the **Solderpad Hardware License 2.1 (SHL-2.1)**. SHL-2.1 is based on Apache-2.0 and provides additional licensing provisions tailored to hardware designs. Both licenses are included in each repository and are intended to be read together.
+
+Some repositories have already adopted this licensing scheme, and the remaining repositories will be migrated accordingly. Please refer to the license files in each repository for the complete terms and conditions governing the use, modification, and redistribution of the components.
 
