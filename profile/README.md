@@ -12,11 +12,11 @@ focusing on scalability, modularity, and maintainability. Each module is designe
 This is a series of floating-point arithmetic library which compatible with IEEE754 standard or ANY other mantissa/exponent combination.
 All IP cores in this series are fully pipelined for maximize the performance, but also optimize to reduce the area.
 
-| Math Function | Repository |
-| -- | -- |
-| Add (a + b) | [HSF1-FPADD-PIPE](https://github.com/hasu-ic-club/hsf1-fpadd-pipe) |
-| Multiply  (a * b) | [HSF2-FPMUL-PIPE](https://github.com/hasu-ic-club/hsf2-fpmul-pipe) |
-| FMA (a * b + c) | [HSF3-FPFMA-PIPE](https://github.com/hasu-ic-club/hsf3-fpfma-pipe) |
+| Math Function | Repository | FPGA | ASIC | Latency | II | Eval. Report |
+| -- | -- | -- | -- | -- | -- | -- |
+| Add (a + b) | [HSF1-FPADD-PIPE](https://github.com/hasu-ic-club/hsf1-fpadd-pipe) | O | O | 3 | 1 | |
+| Multiply  (a * b) | [HSF2-FPMUL-PIPE](https://github.com/hasu-ic-club/hsf2-fpmul-pipe) | O | O | 3 | 1 | | 
+| FMA (a * b + c) | [HSF3-FPFMA-PIPE](https://github.com/hasu-ic-club/hsf3-fpfma-pipe) | O | O | 5-10 (Configurable) | 1 | [FPGA/ASIC](https://github.com/hasu-ic-club/hsf3-fpfma-pipe/blob/master/EVALUATION_RESULT.md) |
 
 ### HSAx Integer/Fixed-point Arithmetic Series
 This is a series of integer/fixed-point arithmetic library. All IP cores in this series are parameterizable and easy to integrate.
