@@ -17,6 +17,7 @@ All IP cores in this series are fully pipelined for maximize the performance, bu
 | Add (a + b) | [HSF1-FPADD-PIPE](https://github.com/hasu-ic-club/hsf1-fpadd-pipe) | O | O | 3 | 1 | |
 | Multiply  (a * b) | [HSF2-FPMUL-PIPE](https://github.com/hasu-ic-club/hsf2-fpmul-pipe) | O | O | 3 | 1 | | 
 | FMA (a * b + c) | [HSF3-FPFMA-PIPE](https://github.com/hasu-ic-club/hsf3-fpfma-pipe) | O | O | 5-10 (Configurable) | 1 | [FPGA/ASIC](https://github.com/hasu-ic-club/hsf3-fpfma-pipe/blob/master/EVALUATION_RESULT.md) |
+| SFU (exp2, sqrt, rcp, rsqrt) | [HSF4-FPSFU-PIPE](https://github.com/hasu-ic-club/hsf4-fpsfu-pipe) | O | O | 5 | 1 | [FPGA/ASIC](https://github.com/hasu-ic-club/hsf4-fpsfu-pipe/blob/master/EVALUATION_RESULT.md) |
 
 ### HSAx Integer/Fixed-point Arithmetic Series
 This is a series of integer/fixed-point arithmetic library. All IP cores in this series are parameterizable and easy to integrate.
